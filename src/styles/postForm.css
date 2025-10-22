@@ -1,0 +1,75 @@
+.post-form-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.post-form-container h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.post-form-container input,
+.post-form-container textarea,
+.post-form-container select {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.post-form-container input:focus,
+.post-form-container textarea:focus,
+.post-form-container select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.post-form-container textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.post-form-container button {
+  background: #3b82f6;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.post-form-container button:hover {
+  background: #2563eb;
+}
+
+.post-form-container button:active {
+  transform: scale(0.98);
+}
+
+.post-form-container .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.post-form-container label {
+  font-size: 0.9rem;
+  color: #374151;
+  font-weight: 500;
+}

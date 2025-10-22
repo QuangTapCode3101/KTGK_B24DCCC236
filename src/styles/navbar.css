@@ -1,0 +1,22 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+}
+.navbar-logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+.navbar-links a {
+  margin-left: 16px;
+  font-weight: 500;
+}
+.active {
+  color: #0078d7;
+  border-bottom: 2px solid #0078d7;
+  padding-bottom: 3px;
+}
